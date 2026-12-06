@@ -172,6 +172,7 @@ docker run --rm --privileged lscr.io/linuxserver/qemu-static --reset
 
 ## Versions
 
+* **06.12.26:** - Rebase to Alpine 3.25.
 * **14.07.26:** - Rebase to Alpine 3.24.
 * **25.05.26:** - Switch to Github releases.
 * **15.02.26:** - Rebase to Alpine 3.23.
